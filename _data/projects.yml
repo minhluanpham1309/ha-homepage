@@ -1,16 +1,29 @@
 projects:
-  - title: Example Research Project
-    period: 2025 – present
-    role: Principal investigator
+  - title: Explainable Personalized Tourism Recommendation
+    period: 2026 – present
+    role: Main member
     funding: ""
     image: ""
     url: ""
     summary: |
-      Short description of the research project, its goals and main results.
-  - title: Another Project
-    period: 2023 – 2025
-    role: Member
-    funding: Example Funding Agency
+      Modeling tourism knowledge and combining it with multilingual review analysis to build
+      personalized tourism recommenders that can explain their suggestions.
+  - title: Knowledge Graphs for Point-of-Interest Recommendation
+    period: 2026
+    role: Lead author
+    funding: ""
     image: ""
     url: ""
-    summary: Another short description.
+    summary: |
+      Cross-dataset evaluation of collaborative filtering and graph-based recommenders, and an
+      empirical study of which spatial and semantic knowledge-graph relations actually help POI
+      recommendation.
+  - title: Vietnamese Question Answering for Tourism and Cultural Heritage
+    period: 2026
+    role: Co-author
+    funding: ""
+    image: ""
+    url: ""
+    summary: |
+      Retrieval-augmented question answering about Vietnamese history, tourism and cultural
+      heritage, with a focus on how the retrieved context affects answer quality.

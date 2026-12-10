@@ -1,5 +1,9 @@
 news:
-  - date: 2026-12-01
-    text: Our homepage is online. 🎉
+  - date: 2026-12-10
+    text: My academic homepage is online.
   - date: 2026-10-15
-    text: One paper accepted at **Example Conference 2026**.
+    text: Our paper on question answering for primary-level informatics was accepted at **FAIR 2026**.
+  - date: 2026-09-15
+    text: "**VI-MSASar** was accepted at **EAI AICON 2026**."
+  - date: 2026-07-15
+    text: "Registered as a main member of the research task on explainable, personalized tourism recommendation with multilingual review analysis."

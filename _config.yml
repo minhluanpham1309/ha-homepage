@@ -1,7 +1,7 @@
 # ===== Cấu hình site =====
 # Phần lớn nội dung được sửa qua trang /admin (lưu trong thư mục _data).
-title: "Hạ"
-description: "Academic homepage"
+title: "Vy-Ha T. Huynh (Huỳnh Thị Vy Hạ)"
+description: "Vy-Ha T. Huynh (Huỳnh Thị Vy Hạ), Lac Hong University. Research on tourism recommender systems, knowledge graphs and Vietnamese NLP."
 url: "https://ha-homepage-orcin.vercel.app"
 baseurl: ""                          # để trống với repo USERNAME.github.io
 lang: en

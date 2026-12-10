@@ -1,21 +1,27 @@
-name: Hạ
+name: Vy-Ha Huynh
 highlight_name: "Vy-Ha T. Huynh|Ha Huynh"   # các cách viết tên được in đậm, cách nhau bởi |
-position: PhD Student
-affiliation: Department of Computer Science, University Name
-affiliation_url: https://example.edu
-email: you@example.com
-location: Ho Chi Minh City, Vietnam
+position: Researcher · M.Sc. in Information Technology
+affiliation: Lac Hong University
+affiliation_url: https://lhu.edu.vn
+email: ""
+location: Dong Nai, Vietnam
 photo: /assets/img/profile.svg
 cv_pdf: ""
 bio: |
-  I am a researcher working on **natural language processing** and **machine learning**.
-  This paragraph is a short biography. Edit it from the admin page.
+  I work on **recommender systems and natural language processing for tourism**.
+  My research combines knowledge graphs, multilingual review analysis and graph-based
+  recommendation models to build tourism recommenders that are personalized and can
+  explain their suggestions.
 
-  Feel free to reach out for collaborations.
+  I hold an M.Sc. in Information Technology from Lac Hong University and a B.Ed. in
+  Informatics Education from Hue University of Education. Alongside research, I lead a
+  software development team at Minh Tri IT Services Co., Ltd.
 interests:
-  - Natural Language Processing
-  - Machine Learning
-  - Vietnamese Language Technology
+  - Tourism Recommender Systems
+  - Knowledge Graphs & GraphRAG
+  - Explainable Recommendation
+  - Aspect-Based Sentiment Analysis
+  - Vietnamese Question Answering
 links:
   google_scholar: ""
   orcid: ""

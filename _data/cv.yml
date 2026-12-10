@@ -1,24 +1,23 @@
 education:
-  - degree: Ph.D. in Computer Science
-    institution: University Name
-    period: 2024 – present
-    details: "Advisor: Prof. Someone"
-  - degree: M.Sc. in Computer Science
-    institution: University Name
-    period: 2021 – 2023
+  - degree: M.Sc. in Information Technology
+    institution: Lac Hong University, Dong Nai
+    period: 2026
+    details: ""
+  - degree: B.Ed. in Informatics Education
+    institution: Hue University of Education, Hue
+    period: 2017
     details: ""
 experience:
-  - title: Research Assistant
-    organization: Example Lab
-    period: 2022 – present
-    details: Working on NLP for low-resource languages.
-awards:
-  - year: "2025"
-    title: Best Paper Award, Example Conference
-service:
-  - text: "Reviewer: Example Conference 2025, Example Journal"
+  - title: Software Developer, Team Lead
+    organization: Minh Tri IT Services Co., Ltd.
+    period: 2020 – present
+    details: ""
+awards: []
+service: []
 skills:
+  - category: Research areas
+    items: Recommender systems, Knowledge graphs, Retrieval-augmented generation, Sentiment analysis, Question answering
   - category: Programming
-    items: Python, PyTorch, LaTeX
+    items: Python, PyTorch, Hugging Face Transformers
   - category: Languages
-    items: Vietnamese (native), English (fluent)
+    items: Vietnamese (native), English
