@@ -2,7 +2,7 @@
 # Phần lớn nội dung được sửa qua trang /admin (lưu trong thư mục _data).
 title: "Hạ"
 description: "Academic homepage"
-url: "https://HA_GITHUB_USERNAME.github.io"   # đổi thành tài khoản GitHub của Hạ
+url: "https://ha-homepage.vercel.app"
 baseurl: ""                          # để trống với repo USERNAME.github.io
 lang: en
 

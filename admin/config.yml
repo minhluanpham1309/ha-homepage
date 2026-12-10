@@ -3,7 +3,7 @@
 # (fine-grained, chỉ cấp quyền "Contents: Read and write" cho repo này).
 backend:
   name: github
-  repo: HA_GITHUB_USERNAME/HA_GITHUB_USERNAME.github.io   # đổi thành tài khoản GitHub của Hạ
+  repo: minhluanpham1309/ha-homepage
   branch: main
   commit_messages:
     create: "Admin: create {{collection}} “{{slug}}”"
@@ -11,8 +11,8 @@ backend:
     uploadMedia: "Admin: upload “{{path}}”"
     deleteMedia: "Admin: delete “{{path}}”"
 
-site_url: https://HA_GITHUB_USERNAME.github.io
-display_url: https://HA_GITHUB_USERNAME.github.io
+site_url: https://ha-homepage.vercel.app
+display_url: https://ha-homepage.vercel.app
 media_folder: assets/uploads
 public_folder: /assets/uploads
 
