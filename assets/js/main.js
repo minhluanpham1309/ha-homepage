@@ -85,7 +85,7 @@ function copyBib(btn) {
     var n = Math.min(70, Math.floor(W * H / 14000));
     pts = []; for (var i = 0; i < n; i++) pts.push({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .35, vy: (Math.random() - .5) * .35, r: Math.random() * 2 + 1 });
   }
-  function color(a) { return document.documentElement.getAttribute('data-theme') === 'dark' ? 'rgba(165,180,252,' + a + ')' : 'rgba(99,102,241,' + a + ')'; }
+  function color(a) { return document.documentElement.getAttribute('data-theme') === 'dark' ? 'rgba(249,168,212,' + a + ')' : 'rgba(245,158,11,' + a + ')'; }
   function draw() {
     ctx.clearRect(0, 0, W, H);
     for (var i = 0; i < pts.length; i++) {
