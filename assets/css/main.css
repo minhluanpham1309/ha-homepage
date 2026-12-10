@@ -254,3 +254,8 @@ pre code { background: none; padding: 0; border: 0; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* publication status pill */
+.pub-status { display:inline-block; margin-left:8px; padding:1px 9px; font-size:.72rem; font-style:normal; font-weight:600; border-radius:999px; background:rgba(16,185,129,.14); color:#059669; border:1px solid rgba(16,185,129,.35); vertical-align:middle; }
+.pub-status.is-review { background:rgba(245,158,11,.12); color:#d97706; border-color:rgba(245,158,11,.4); }
+[data-theme="dark"] .pub-status { color:#34d399; } [data-theme="dark"] .pub-status.is-review { color:#fbbf24; }
