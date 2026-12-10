@@ -11,8 +11,8 @@ backend:
     uploadMedia: "Admin: upload “{{path}}”"
     deleteMedia: "Admin: delete “{{path}}”"
 
-site_url: https://ha-homepage.vercel.app
-display_url: https://ha-homepage.vercel.app
+site_url: https://ha-homepage-orcin.vercel.app
+display_url: https://ha-homepage-orcin.vercel.app
 media_folder: assets/uploads
 public_folder: /assets/uploads
 

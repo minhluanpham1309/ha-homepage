@@ -55,4 +55,4 @@ bundle exec jekyll serve
 - Trang: `index.html`, `publications.html`, `projects.html`, `cv.html`, `news.html`.
 
 ---
-Live: https://ha-homepage.vercel.app · Admin: https://ha-homepage.vercel.app/admin/ (deploy tự động bằng Vercel khi có commit vào `main`)
+Live: https://ha-homepage-orcin.vercel.app · Admin: https://ha-homepage-orcin.vercel.app/admin/ (deploy tự động bằng Vercel khi có commit vào `main`)
