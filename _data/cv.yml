@@ -1,23 +1,35 @@
 education:
-  - degree: M.Sc. in Information Technology
-    institution: Lac Hong University, Dong Nai
-    period: 2026
-    details: ""
-  - degree: B.Ed. in Informatics Education
-    institution: Hue University of Education, Hue
-    period: 2017
-    details: ""
+- degree: M.Sc. in Information Technology
+  degree_vi: Thạc sĩ Công nghệ Thông tin
+  institution: Lac Hong University, Dong Nai
+  institution_vi: Trường Đại học Lạc Hồng, Đồng Nai
+  period: 2026
+  details: ''
+- degree: B.Ed. in Informatics Education
+  degree_vi: Cử nhân Sư phạm Tin học
+  institution: Hue University of Education, Hue
+  institution_vi: Trường Đại học Sư phạm Huế
+  period: 2017
+  details: ''
 experience:
-  - title: Software Developer, Team Lead
-    organization: Minh Tri IT Services Co., Ltd.
-    period: 2020 – present
-    details: ""
+- title: Software Developer, Team Lead
+  title_vi: Lập trình viên, Trưởng nhóm
+  organization: Minh Tri IT Services Co., Ltd.
+  organization_vi: Công ty TNHH Dịch vụ Công nghệ Thông tin Minh Trí
+  period: 2020 – present
+  period_vi: 2020 – nay
+  details: ''
 awards: []
 service: []
 skills:
-  - category: Research areas
-    items: Recommender systems, Knowledge graphs, Retrieval-augmented generation, Sentiment analysis, Question answering
-  - category: Programming
-    items: Python, PyTorch, Hugging Face Transformers
-  - category: Languages
-    items: Vietnamese (native), English
+- category: Research areas
+  category_vi: Hướng nghiên cứu
+  items: Recommender systems, Knowledge graphs, Retrieval-augmented generation, Sentiment analysis, Question answering
+  items_vi: Hệ gợi ý, Knowledge graph, Retrieval-augmented generation, Phân tích cảm xúc, Hỏi đáp
+- category: Programming
+  category_vi: Lập trình
+  items: Python, PyTorch, Hugging Face Transformers
+- category: Languages
+  category_vi: Ngôn ngữ
+  items: Vietnamese (native), English
+  items_vi: Tiếng Việt (bản ngữ), Tiếng Anh

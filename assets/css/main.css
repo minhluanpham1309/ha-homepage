@@ -281,3 +281,9 @@ pre code { background: none; padding: 0; border: 0; }
 .avatar { border-radius: 22px; object-position: center bottom; }
 @keyframes glowpulse { 0%,100% { opacity: .35; } 50% { opacity: .6; } }
 @media (max-width: 860px) { .avatar-ring { width: min(220px, 60vw); } }
+
+/* ===== bilingual EN/VI ===== */
+html[data-lang="en"] .l-vi, html[data-lang="vi"] .l-en { display: none !important; }
+.lang-toggle { display: inline-flex; align-items: center; gap: 2px; padding: 3px; border-radius: 999px; border: 1px solid var(--border); background: var(--glass); cursor: pointer; font: inherit; font-size: .75rem; color: var(--muted); }
+.lang-toggle b { padding: 4px 8px; border-radius: 999px; font-weight: 700; letter-spacing: .04em; transition: background .2s, color .2s; }
+html[data-lang="en"] .lang-toggle .lt-en, html[data-lang="vi"] .lang-toggle .lt-vi { background: var(--grad); color: #fff; }

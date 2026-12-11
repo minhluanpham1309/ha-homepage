@@ -1,29 +1,45 @@
 projects:
-  - title: Explainable Personalized Tourism Recommendation
-    period: 2026 – present
-    role: Main member
-    funding: ""
-    image: ""
-    url: ""
-    summary: |
-      Modeling tourism knowledge and combining it with multilingual review analysis to build
-      personalized tourism recommenders that can explain their suggestions.
-  - title: Knowledge Graphs for Point-of-Interest Recommendation
-    period: 2026
-    role: Lead author
-    funding: ""
-    image: ""
-    url: ""
-    summary: |
-      Cross-dataset evaluation of collaborative filtering and graph-based recommenders, and an
-      empirical study of which spatial and semantic knowledge-graph relations actually help POI
-      recommendation.
-  - title: Vietnamese Question Answering for Tourism and Cultural Heritage
-    period: 2026
-    role: Co-author
-    funding: ""
-    image: ""
-    url: ""
-    summary: |
-      Retrieval-augmented question answering about Vietnamese history, tourism and cultural
-      heritage, with a focus on how the retrieved context affects answer quality.
+- title: Explainable Personalized Tourism Recommendation
+  title_vi: Gợi ý du lịch cá nhân hóa có khả năng giải thích
+  period: 2026 – present
+  period_vi: 2026 – nay
+  role: Main member
+  role_vi: Thành viên thực hiện chính
+  funding: ''
+  image: ''
+  url: ''
+  summary: |
+    Modeling tourism knowledge and combining it with multilingual review analysis to build
+    personalized tourism recommenders that can explain their suggestions.
+  summary_vi: |
+    Mô hình hóa tri thức du lịch và kết hợp với phân tích đánh giá đa ngôn ngữ để xây dựng hệ gợi ý
+    du lịch cá nhân hóa, có thể giải thích vì sao đưa ra từng gợi ý.
+- title: Knowledge Graphs for Point-of-Interest Recommendation
+  title_vi: Knowledge graph cho gợi ý địa điểm (POI)
+  period: 2026
+  role: Lead author
+  role_vi: Tác giả chính
+  funding: ''
+  image: ''
+  url: ''
+  summary: |
+    Cross-dataset evaluation of collaborative filtering and graph-based recommenders, and an
+    empirical study of which spatial and semantic knowledge-graph relations actually help POI
+    recommendation.
+  summary_vi: |
+    So sánh các mô hình collaborative filtering và mô hình dựa trên đồ thị trên nhiều dataset, và khảo sát
+    thực nghiệm xem quan hệ không gian, ngữ nghĩa nào trong knowledge graph thực sự giúp gợi ý POI tốt hơn.
+- title: Vietnamese Question Answering for Tourism and Cultural Heritage
+  title_vi: Hỏi đáp tiếng Việt về du lịch và di sản văn hóa
+  period: 2026
+  role: Co-author
+  role_vi: Đồng tác giả
+  funding: ''
+  image: ''
+  url: ''
+  summary: |
+    Retrieval-augmented question answering about Vietnamese history, tourism and cultural
+    heritage, with a focus on how the retrieved context affects answer quality.
+  summary_vi: |
+    Hỏi đáp bằng retrieval-augmented generation về lịch sử, du lịch và di sản văn hóa Việt Nam, tập trung
+    vào việc ngữ cảnh lấy từ bước retrieval ảnh hưởng thế nào đến chất lượng câu trả lời.

@@ -1,9 +1,13 @@
 news:
-  - date: 2026-12-10
-    text: My academic homepage is online.
-  - date: 2026-10-15
-    text: Our paper on question answering for primary-level informatics was accepted at **FAIR 2026**.
-  - date: 2026-09-15
-    text: "**VI-MSASar** was accepted at **EAI AICON 2026**."
-  - date: 2026-07-15
-    text: "Registered as a main member of the research task on explainable, personalized tourism recommendation with multilingual review analysis."
+- date: 2026-12-10
+  text: My academic homepage is online.
+  text_vi: Trang cá nhân học thuật của tôi chính thức hoạt động.
+- date: 2026-10-15
+  text: Our paper on question answering for primary-level informatics was accepted at **FAIR 2026**.
+  text_vi: Bài báo về hệ thống hỏi đáp Tin học tiểu học được chấp nhận tại **FAIR 2026**.
+- date: 2026-09-15
+  text: '**VI-MSASar** was accepted at **EAI AICON 2026**.'
+  text_vi: '**VI-MSASar** được chấp nhận tại **EAI AICON 2026**.'
+- date: 2026-07-15
+  text: Registered as a main member of the research task on explainable, personalized tourism recommendation with multilingual review analysis.
+  text_vi: Đăng ký là thành viên thực hiện chính của nhiệm vụ KH&CN về gợi ý du lịch cá nhân hóa có khả năng giải thích, kết hợp phân tích đánh giá đa ngôn ngữ.

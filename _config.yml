@@ -5,6 +5,7 @@ description: "Vy-Ha T. Huynh (Huỳnh Thị Vy Hạ), Lac Hong University. Resea
 url: "https://ha-homepage-orcin.vercel.app"
 baseurl: ""                          # để trống với repo USERNAME.github.io
 lang: en
+default_lang: vi       # ngôn ngữ mặc định: en hoặc vi
 
 markdown: kramdown
 kramdown:

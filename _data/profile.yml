@@ -1,12 +1,16 @@
 name: Vy-Ha Huynh
-highlight_name: "Vy-Ha T. Huynh|Ha Huynh"   # các cách viết tên được in đậm, cách nhau bởi |
+name_vi: Huỳnh Thị Vy Hạ
+highlight_name: Vy-Ha T. Huynh|Ha Huynh
 position: Researcher · M.Sc. in Information Technology
+position_vi: Nghiên cứu viên · Thạc sĩ Công nghệ Thông tin
 affiliation: Lac Hong University
+affiliation_vi: Trường Đại học Lạc Hồng
 affiliation_url: https://lhu.edu.vn
-email: ""
+email: ''
 location: Dong Nai, Vietnam
+location_vi: Đồng Nai, Việt Nam
 photo: /assets/img/ha.jpg
-cv_pdf: ""
+cv_pdf: ''
 bio: |
   I work on **recommender systems and natural language processing for tourism**.
   My research combines knowledge graphs, multilingual review analysis and graph-based
@@ -16,16 +20,30 @@ bio: |
   I hold an M.Sc. in Information Technology from Lac Hong University and a B.Ed. in
   Informatics Education from Hue University of Education. Alongside research, I lead a
   software development team at Minh Tri IT Services Co., Ltd.
+bio_vi: |
+  Tôi nghiên cứu **hệ gợi ý và xử lý ngôn ngữ tự nhiên cho lĩnh vực du lịch**. Các công trình của tôi
+  kết hợp knowledge graph, phân tích đánh giá đa ngôn ngữ và các mô hình gợi ý dựa trên đồ thị, để xây dựng
+  hệ gợi ý du lịch vừa cá nhân hóa, vừa giải thích được vì sao đưa ra từng gợi ý.
+
+  Tôi tốt nghiệp Thạc sĩ Công nghệ Thông tin tại Trường Đại học Lạc Hồng và Cử nhân Sư phạm Tin học
+  tại Trường Đại học Sư phạm Huế. Song song với nghiên cứu, tôi là trưởng nhóm phát triển phần mềm
+  tại Công ty TNHH Dịch vụ Công nghệ Thông tin Minh Trí.
 interests:
-  - Tourism Recommender Systems
-  - Knowledge Graphs & GraphRAG
-  - Explainable Recommendation
-  - Aspect-Based Sentiment Analysis
-  - Vietnamese Question Answering
+- Tourism Recommender Systems
+- Knowledge Graphs & GraphRAG
+- Explainable Recommendation
+- Aspect-Based Sentiment Analysis
+- Vietnamese Question Answering
+interests_vi:
+- Hệ gợi ý du lịch
+- Knowledge Graph & GraphRAG
+- Gợi ý có khả năng giải thích
+- Phân tích cảm xúc theo khía cạnh (ABSA)
+- Hỏi đáp tiếng Việt
 links:
-  google_scholar: ""
-  orcid: ""
-  github: ""
-  linkedin: ""
-  researchgate: ""
-  twitter: ""
+  google_scholar: ''
+  orcid: ''
+  github: ''
+  linkedin: ''
+  researchgate: ''
+  twitter: ''
